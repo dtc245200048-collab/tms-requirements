@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Xem Kanban Board
+    url: https://github.com/dtc245200048-collab/tms-requirements/projects/1
+    about: Xem trạng thái các yêu cầu trên Kanban board
+  - name: Xem Traceability Matrix
+    url: https://github.com/dtc245200048-collab/tms-requirements/wiki/Traceability
+    about: Xem ma trận traceability NEED-FEAT-UC-SUPL
+  - name: Câu hỏi về quy trình RE
+    url: https://github.com/dtc245200048-collab/tms-requirements/discussions
+    about: Đặt câu hỏi về quy trình RE trong GitHub Discussions
+```[cite: 15, 16, 17, 18, 19, 47]
+
+*(Mẹo: nếu bạn đã có Git/VS Code trên máy thì có thể clone repo về tạo cả 4 file một lúc rồi push; còn làm thẳng trên web thì cứ tạo từng file như trên là xong.)* Xong 4 file thì báo mình qua **Bước 3: Labels & Milestones**[cite: 15, 19, 21].
